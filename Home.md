@@ -11,7 +11,7 @@ here are some diagramms created using [Visual Paradigm](https://en.wikipedia.org
 
 * [Class Diagram](https://github.com/walidhocine/DevHackLife/blob/master/Diagramme%20de%20classe.vpp)
 * [Package Diagram](https://github.com/walidhocine/DevHackLife/blob/master/Diagramme%20de%20Package.vpp)
-* [Class Diagramm per Package (https://github.com/walidhocine/DevHackLife/blob/master/diagramme%20de%20classe%20par%20package.zip)
+* [Class Diagramm per Package](https://github.com/walidhocine/DevHackLife/blob/master/diagramme%20de%20classe%20par%20package.zip)
 * [Sequence Diagram](https://github.com/walidhocine/DevHackLife/blob/master/Diagramme%20%20de%20Sequence.vpp)
 * [Component Diagram](https://github.com/walidhocine/DevHackLife/blob/master/Diagramme%20de%20Composants.vpp)
 
